@@ -1,16 +1,19 @@
-## Hi there 👋
+# Eric Turso
 
-<!--
-**ETURSO/ETURSO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Entrepreneur · Author · Technology Innovator**
 
-Here are some ideas to get you started:
+Based in New York, United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I explore the intersection of technology, business strategy, construction intelligence and human behavior, developing practical solutions to complex real-world problems.
+
+## Current projects
+
+- [GreyLine Forensics](https://greylineforensics.com) — Construction risk and forensic consulting.
+- **FieldOS** — Field operations technology in development.
+- **BuildSafe** — Construction accountability technology in development.
+- **UNTOLD LAWS** — Authorship and philosophy.
+
+## Official websites
+
+- [Eric Turso](https://ericturso.com)
+- [GreyLine Forensics](https://greylineforensics.com)
